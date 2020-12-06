@@ -11,4 +11,8 @@ Welcome to the Codeforces-Android-App wiki!
 > > 2. Code-Lab Lesson 2 :- https://developer.android.com/courses/kotlin-android-fundamentals/toc#lesson_2_layouts. This will give you basic idea of android development.
 > > 3. Keyboard Shortcuts that will increase your productivity. Follow this link -> https://gautam.io/work/android_studio_shortcuts/
 
+> How to Contribute
+> > View this url to understand how to contribute : https://github.com/firstcontributions/first-contributions/blob/master/README.md
+> > Make sure to give meaningful commit message and commit after completing a functionality/task.
+
 > By now you have made 2 apps using the code-labs. Now to make yourself comfortable with git I recommend to use git while creating those apps. Android studio has inbuilt terminal which you can use to perform git commands. For your help here is the link to download git-cheatsheet (https://www.atlassian.com/dam/jcr:e7e22f25-bba2-4ef1-a197-53f46b6df4a5/SWTM-2088_Atlassian-Git-Cheatsheet.pdf).
