@@ -16,3 +16,10 @@ Welcome to the Codeforces-Android-App wiki!
 > > Make sure to give meaningful commit message and commit after completing a functionality/task.
 
 > By now you have made 2 apps using the code-labs. Now to make yourself comfortable with git I recommend to use git while creating those apps. Android studio has inbuilt terminal which you can use to perform git commands. For your help here is the link to download git-cheatsheet (https://www.atlassian.com/dam/jcr:e7e22f25-bba2-4ef1-a197-53f46b6df4a5/SWTM-2088_Atlassian-Git-Cheatsheet.pdf).
+
+## Week 2 Tasks
+> Learning all important components required for the project
+> > 1. Follow this tutorial https://www.youtube.com/playlist?list=PLQkwcJG4YTCRF8XiCRESq1IFFW8COlxYJ and learn each and every component.
+> > 2. Follow this youtuber. His videos are awesome to learn some great android. Link https://www.youtube.com/c/CodingWithMitch/playlists
+> > 3. Follow the documentation. Implement things on your own. Scratch the stackoverflow, medium, etc. 
+> ### Assignment for this week: Build a news app
